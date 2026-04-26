@@ -1,0 +1,81 @@
+.tableimg {
+    width: 100%;
+    /* Steaches image to full screen */
+    height: 110vh;
+    /* Makes image slightly taller than the full screen height */
+    object-fit: cover;
+    position: fixed;
+    /* Keeps image fixed while scrolling */
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    z-index: -1;
+    /* Sends image behind other content */
+}
+
+table {
+    width: 90%;
+    /* Makes thw table width slightly smaller than the full page */
+    margin-left: 80px;
+    height: 600px;
+    border-collapse: collapse;
+    /* Removes spacing between table cells */
+    margin-top: 10%;
+    /* Adds space from abovethe content */
+}
+
+th,
+td {
+    border: 4px solid black;
+    /* Adds thick boreder around each cell */
+    padding: 10px;
+    /* Adds space inside each cell */
+    text-align: center;
+}
+
+tr {
+    font-size: 20px;
+    font-weight: 900;
+    /* Makes text bold */
+}
+
+.headings {
+    font-size: 27px;
+    color: rgb(3, 3, 33);
+    background-color: rgba(240, 248, 255, 0.777);
+}
+
+.bg1 {
+    background-color: rgba(62, 49, 245, 0.853);
+    color: whitesmoke;
+}
+
+.bg2 {
+    background-color: rgba(32, 23, 115, 0.903);
+    color: whitesmoke;
+}
+
+.bg2:hover,
+.bg1:hover {
+    background-color: rgba(185, 181, 181, 0.873);
+    /* Changes background color when hovered */
+    color: rgb(27, 25, 25);
+    /* Changes text color when hovered */
+}
+
+.icon-img {
+    width: 26px;
+    height: 26px;
+}
+
+.table-logo {
+    height: 70px;
+    width: 70px;
+}
+
+/* Table heading styling */
+#row1 {
+    font-size: 30px;
+    background: rgba(245, 245, 245, 0.908);
+}

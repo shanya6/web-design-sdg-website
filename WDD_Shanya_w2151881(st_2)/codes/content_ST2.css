@@ -1,0 +1,98 @@
+/* Background image styling */
+.pollution-img {
+    position: fixed;
+    /* Keep image fixed while scrolling */
+    object-fit: cover;
+    /* Make image cover the entire screen*/
+    width: 100%;
+    margin: 0;
+    height: 100vh;
+    /* 100% viewport height - making image as tall as the full height of screen*/
+    top: 0;
+    left: 0;
+    z-index: -1;
+    /* Puts the image behind other content */
+}
+
+.pollution-content {
+    margin-top: 100px;
+    /* Adds 100px space above the content */
+}
+
+/* Main heading styling */
+h1 {
+    font-size: 50px;
+    text-align: center;
+    color: rgb(161, 249, 228);
+    background-color: rgba(0, 0, 0, 0.804);
+}
+
+/* causes, effects, solutions heading styling */
+h3 {
+    font-size: 40px;
+}
+
+/* Introduction and ending section box styling */
+.intro,
+.end {
+    background-color: rgba(240, 248, 255, 0.829);
+    height: 200px;
+    margin: 30px;
+    /* Adds space around entire box */
+    border-radius: 15px;
+    font-weight: 800;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* Paragraph text styling for intro and ending */
+p {
+    margin: 20px;
+    /* 20px space on all four sides around the paragraph */
+    padding: 50px 0;
+    /*Adds padding to top and bottom and 0 padding to left and right */
+    font-size: 27px;
+    line-height: 1.6;
+    /* keeps space between lines */
+}
+
+/* Styling for effects, causes, solutions sections */
+.causes,
+.effects,
+.solutions {
+    background-color: rgba(240, 248, 255, 0.829);
+    /* Aligns text and images Side by side */
+    display: flex;
+    margin: 30px;
+    border-radius: 10px;
+    color: rgb(7, 5, 5);
+}
+
+/* Image styling for causes, effects, solutions sections */
+.causes-img,
+.effects-img,
+.solutions-img {
+    width: 600px;
+    height: 600px;
+    border-radius: 10px;
+    /* Creates rounded corners */
+    margin-right: 20px;
+    /* Adds space between image and text */
+    border-right: 4px solid rgb(7, 3, 3);
+    /* Creates border only on the right side of the image */
+}
+
+.causes-text,
+.effects-text,
+.solutions-text {
+    width: 680px;
+    margin-left: 90px;
+    font-size: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* list spacing */
+li {
+    /* adds 30px space underneath each list item */
+    margin-bottom: 30px;
+}

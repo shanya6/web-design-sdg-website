@@ -1,0 +1,260 @@
+/* Background video styling */
+video {
+  width: 100%;
+  /* Full width */
+  height: 100vh;
+  /* Full screen height */
+  object-fit: cover;
+  /* Cover screen with video */
+  position: absolute;
+  /* To position behind content (can place wherever you want with top, left, bottom and right)*/
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: -1;
+  /* PLaces the video behind everything else on the page */
+}
+
+/* Quote after video */
+#quote {
+  position: relative;
+  /* keeping quote in normal spot but allows to slightly change position when needed*/
+  background: rgba(0, 0, 0, 0.763);
+  height: 100px;
+  /* sets height of the quote box */
+  width: 100%;
+  /* Streches quote box to full width */
+  display: flex;
+  /* Enables flexible positioning and styling of quote*/
+  justify-content: center;
+  /* Centers content from left and right */
+  align-items: center;
+  /* Centers content from top and bottom */
+  font-size: 40px;
+  /* Makes text big */
+  top: 620px;
+  /* Moves the entire box 620px downwards from its original position */
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color: rgb(186, 182, 182);
+}
+
+#misvis {
+  position: relative;
+  margin-top: 620px;
+  /* Push section 620px down from above */
+  padding: 0 60px;
+  /* Adds left and right space of 60px */
+  background-image: url("../images/diver-sea-surrounded-by-wild-nature.jpg");
+  /* Background image for this section */
+  background-size: cover;
+  /* Fills container with image */
+  background-position: center;
+  /* Keeps image centered */
+  height: 600px;
+  z-index: -1;
+  /* Keeps this section behind the navigation bar */
+}
+
+#mission,
+#vision {
+  position: absolute;
+  /* Allows to manually place the content wherever you want */
+  padding: 20px 30px;
+  /*20px padding vertically and 30px padding horizontally */
+  font-size: 30px;
+  /* Larger font size */
+  border-radius: 20px;
+  /* Rounded corners */
+  text-align: center;
+  /* Centers text in each box */
+  transition: 1s;
+  /* Takes 1 second to change the style when you hover over them */
+  height: 300px;
+  width: 400px;
+}
+
+#mission {
+  /* Places box 290px from the right */
+  right: 290px;
+}
+
+#vision {
+  /* Places box 100px from the left */
+  left: 100px;
+}
+
+.misvis-text {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #9dd0ea;
+  position: absolute;
+  /* Allows to make manual changes */
+  opacity: 0;
+  /* Hides content */
+  border: 5px solid black;
+  /* Adds border with 5px width */
+  background-color: rgba(0, 0, 0, 0.763);
+  font-weight: 600;
+  /* Emphasizes the text */
+  font-size: 27px;
+  width: 600px;
+  height: 300px;
+  display: flex;
+  /* Controls how content inside the box behaves */
+  justify-content: center;
+  /* Centers content from left and right */
+  align-items: center;
+  /* Centers content from top and bottom */
+  border-radius: 30px;
+  top: 150px;
+  /* Positions 150px downwards from the top of #misvis*/
+}
+
+.mission-heading,
+.vision-heading {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.341);
+  backdrop-filter: blur(10px);
+  /* Blurs everything behind the elemnt by 10px */
+  width: 300px;
+  height: 100px;
+  opacity: 1;
+  /* Makes element fully visible */
+  transition: .5s;
+  /* Takes 0.5 seconds to fade when hovered over*/
+  color: rgb(202, 199, 199);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+  top: 230px;
+  left: 200px;
+}
+
+/* change styles inside missio-heading and vision-heading when hovered over */
+#mission:hover .mission-heading,
+#vision:hover .vision-heading {
+  opacity: 0;
+  /* Hides mission and vision heading when hovered over*/
+}
+
+/* change styles inside misvis-text when hovered over mission and vision */
+#mission:hover .misvis-text,
+#vision:hover .misvis-text {
+  opacity: 1;
+  /* Shows hidden misvis-text when hovered over*/
+}
+
+#mission:hover,
+#vision:hover {
+  transform: scale(1.1);
+  /* Zoom the box 10% from normal size */
+}
+
+#quote2 {
+  background: rgb(0, 0, 0);
+  height: 100px;
+  width: 100%;
+  display: flex;
+  /* to control child elements */
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: bold;
+  /* Emphasizes quote size */
+  text-align: center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: rgb(164, 164, 164);
+}
+
+/* Topics for boxes */
+.box {
+  background-image: url(../images/white-sand-beach-mobile-phone-wallpaper-drone-shot.jpg);
+  /* Background image */
+  background-size: cover;
+  height: 100vh;
+  /* Full height of the visible screen area*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+#box1,
+#box2,
+#box3,
+#box4 {
+  width: 350px;
+  height: 350px;
+  color: rgb(5, 1, 1);
+  border-radius: 20px;
+  display: flex;
+  /* Allows to control child elements */
+  flex-direction: column;
+  /* Put items ina vertical line */
+  justify-content: center;
+  align-items: center;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: center;
+  background-size: cover;
+  /* Makes sure background image fills the the box */
+}
+
+#box1 {
+  background-image: url(../images/pollution.jpg);
+  /* Pollution image */
+}
+
+/* Box backgrounds */
+#box2 {
+  background-image: url(../images/coralreefs.jpeg);
+  /* Coral reefs image */
+}
+
+#box3 {
+  background-image: url(../images/overfishing.jpg);
+  /* Overfishing image */
+}
+
+#box4 {
+  background-image: url(../images/beachclean.jpg);
+  /* Beach cleaning image */
+}
+
+#box1:hover,
+#box2:hover,
+#box3:hover,
+#box4:hover {
+  transform: scale(1.2);
+  /*The box zooms 20% larger than its original size */
+  transition: 1s;
+  /* Makes the change happen in 1 second */
+}
+
+.button {
+  width: 80px;
+  height: 40px;
+  background-color: rgb(3, 20, 38);
+  text-decoration: none;
+  /* Removes underlines*/
+  border-radius: 5px;
+  font-weight: bold;
+  margin-top: 150px;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  border: 3px solid rgb(8, 8, 8);
+}
+
+.button:hover {
+  background: rgba(245, 240, 240, 0.616);
+  /* Chnages the color when hovered */
+  transition: 0.3s;
+  /* Changes color in 0.3 seconds when hovered */
+  color: black;
+}
